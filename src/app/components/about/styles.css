@@ -1,0 +1,23 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Set up a dark theme for the entire application */
+[data-bs-theme="dark"] {
+    --bs-body-bg: #111827; /* Equivalent to bg-gray-900 */
+    --bs-body-color: #e5e7eb; /* Equivalent to text-gray-200 */
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+/* Custom utility for gradient text */
+.text-gradient {
+    background-image: linear-gradient(to right, #818cf8, #a78bfa); /* from-indigo-400 to-purple-500 */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.section-bg {
+    background-color: #1f2937; /* Equivalent to bg-gray-800 */
+}

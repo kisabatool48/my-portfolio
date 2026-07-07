@@ -1,0 +1,72 @@
+<section id="about" class="about-section">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+      <div class="about-image">
+        <div class="image-wrapper">
+          <img src="assets/profile.JPG" alt="Profile Picture" />
+        </div>
+      </div>
+
+      <div class="about-text">
+        <h3>Hello! I'm a Frontend Web Developer</h3>
+        <p>
+          I'm passionate about creating elegant solutions to complex problems.
+          With over 3 years of experience in web development, I specialize in
+          building responsive and user-friendly applications.
+        </p>
+        <p>
+          My journey in programming started during my university years, and since
+          then, I've worked on numerous projects.I love learning new technologies
+          and staying updated with the latest trends in web development.
+        </p>
+        <p>
+          When I'm not coding, you can find me reading tech blogs, contributing to
+          open-source projects.
+        </p>
+
+        <div class="about-stats">
+          <div *ngFor="let stat of stats" class="stat-card">
+            <h4>{{ stat.value }}</h4>
+            <p>{{ stat.label }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-section">
+      <h3 class="timeline-title">Professional Experience</h3>
+      <div class="timeline">
+        <div *ngFor="let exp of experiences; let i = index" class="timeline-item" [class.left]="i % 2 === 0"
+          [class.right]="i % 2 !== 0">
+          <div class="timeline-content">
+            <h4>{{ exp.role }}</h4>
+            <h5>{{ exp.company }}</h5>
+            <span class="period">{{ exp.period }}</span>
+            <p>{{ exp.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="education-section">
+      <h3 class="education-title">Education/Courses</h3>
+      <div class="education-grid">
+        <div *ngFor="let edu of education" class="education-card">
+          <div class="edu-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"></path>
+            </svg>
+          </div>
+          <h4>{{ edu.degree }}</h4>
+          <h5>{{ edu.institution }}</h5>
+          <span class="year">{{ edu.year }}</span>
+          <p>{{ edu.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
